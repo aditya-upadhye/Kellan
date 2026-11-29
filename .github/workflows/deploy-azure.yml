@@ -50,7 +50,7 @@ jobs:
         run: python3 -m unittest discover -s .github/scripts -p test_container_apps.py
 
       - name: Install Azure Developer CLI
-        uses: Azure/setup-azd@634ad924cf8baef2257898ba5663be8d19f15aca # v2.3.0
+        uses: Azure/setup-azd@413f112a14d9b57e38ed09d704c451124cd4ff08 # v2.4.1
         with:
           version: 1.35.1
 
